@@ -6,5 +6,6 @@ Part Number,Name,Quantity
 950-00039-1,CurrentLimitedMultiTilt,1
 950-00043-1,IsolatedOmniController,3
 950-00044-1,IsolatedPowerDistribution,1
-950-00045-1,IsolatedPinchValveController,4
+950-00045-1,IsolatedPinchValveController,1
+950-00059-2,IsolatedPinchValveFollower,3
 950-00051-1,TMC5130Hopper,8

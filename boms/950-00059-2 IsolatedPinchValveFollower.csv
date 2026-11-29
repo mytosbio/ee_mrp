@@ -1,0 +1,23 @@
+﻿Line #,Name,Description,Designator,Quantity,Value,Manufacturer Part Number,Manufacturer,Status
+1,CC0402KRX5R7BB104,"Surface Mount Ceramic Multilayer Capacitor, 100nF, 10%, X5R, 16V, 0402",C1,1,100nF,CC0402KRX5R7BB104,Yageo,Generic
+2,SMF26A,"ESD Diode, 26 V Standoff, 42 V Clamp, ±30 kV Protection, 100 pF, SOD-123FL","D1, D2",2,,SMF26A,Littelfuse,Critical
+3,SMF6.0A,"ESD Diode, 6 V Standoff, 10.3 V Clamp, ±30 kV Protection, 100 pF, SOD-123FL","D3, D6",2,,SMF6.0A,Littelfuse,Critical
+4,ESD441DPYR,"ESD Diode, 5.5 V Standoff, 7.6 V Clamp, ±30 kV Protection, 1.0 pF, X1SON (0402)","D4, D5, D7, D8",4,,ESD441DPYR,Texas Instruments,Critical
+5,APT1608SGC,"Green LED, Clear, Rectangle Lens, 0603","DS1, DS2, DS3.1, DS3.2, DS3.3, DS3.4, DS3.5, DS3.6, DS3.7, DS3.8",10,,APT1608SGC,Kingbright,Generic
+6,0154004.DR,"Fuse, Very Fast Acting, 4A, 125V, SMD",F1,1,4A,0154004.DR,Littelfuse,Critical
+7,430450620,"Micro-Fit 3.0 Vertical Header, 3.00mm Pitch, Dual Row, 6 Circuits, with Solder Tab, 0.76µm Gold Plating, Glow-Wire Capable, Black","J1, J2",2,,430450620,Molex,Critical
+8,430450420,"Micro-Fit 3.0 Vertical Header, 3.00mm Pitch, Dual Row, 4 Circuits, with Solder Tab, 0.76µm Gold Plating, Glow-Wire Capable, Black","J3, J4",2,,430450420,Molex,Critical
+9,430450220,"Micro-Fit 3.0 Vertical Header, 3.00mm Pitch, Dual Row, 2 Circuits, with Solder Tab, 0.76µm Gold Plating, Glow-Wire Capable, Black","J5.1, J5.2, J5.3, J5.4, J5.5, J5.6, J5.7, J5.8",8,,430450220,Molex,Critical
+10,CRCW040212K0FKED,"SMD Chip Resistor, 12.0 kohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose",R1,1,12k,CRCW040212K0FKED,Vishay,Generic
+11,CRCW04021K50FKTD,"SMD Chip Resistor, 1.50 kohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose",R2,1,1.5k,CRCW04021K50FKTD,Vishay,Generic
+12,CRCW04021K00FKTD,"SMD Chip Resistor, 1.00 kohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose","R3.1, R3.2, R3.3, R3.4, R3.5, R3.6, R3.7, R3.8",8,1k,CRCW04021K00FKTD,Vishay,Generic
+13,CRCW040210K0FKED,"SMD Chip Resistor, 10.0 kohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose","R4.1, R4.2, R4.3, R4.4, R4.5, R4.6, R4.7, R4.8",8,10k,CRCW040210K0FKED,Vishay,Generic
+14,CRCW0402560RFKED,"SMD Chip Resistor, 560 ohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose","R5.1, R5.2, R5.3, R5.4, R5.5, R5.6, R5.7, R5.8",8,560,CRCW0402560RFKED,Vishay,Generic
+15,CRCW06034K70FKEDHP,"SMD Chip Resistor, 4.7 kOhm, ± 1%, 330 mW, 0603 [1608 Metric], Thick Film, General Purpose","R6.1, R6.2, R6.3, R6.4, R6.5, R6.6, R6.7, R6.8, R8.1, R8.2, R8.3, R8.4, R8.5, R8.6, R8.7, R8.8",16,4.7k,CRCW06034K70FKEDHP,Vishay,Critical
+16,CRCW040222R0FKED,"SMD Chip Resistor, 22.0 ohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose","R7.1, R7.2, R7.3, R7.4, R7.5, R7.6, R7.7, R7.8",8,22,CRCW040222R0FKED,Vishay,Generic
+17,CRCW0402100KFKED,"SMD Chip Resistor, 100 kohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose","R21, R22, R23",3,100k,CRCW0402100KFKED,Vishay,Generic
+18,"TLP3481(TP,E","Solid State Relay, 3A, 0-60V, 11-4Q1","SSR1.1, SSR1.2, SSR1.3, SSR1.4, SSR1.5, SSR1.6, SSR1.7, SSR1.8",8,,"TLP3481(TP,E",Toshiba,Critical
+19,RDS3-8S-1065-1-SMT-TR,"Coded Rotary Switch, 8 Position, Surface Mount 2.54 mm Pitch, Flush Cross Actuator w/ Cap",SW1,1,,RDS3-8S-1065-1-SMT-TR,Same Sky,Critical
+20,5016,"Test Loop, SMD",TP5,1,,5016,Keystone Electronics,Generic
+21,PS2911-1-F3-AX,Optocoupler DC-IN 1-CH Transistor DC-OUT 4-Pin Ultra Small Flat T/R,"U1.1, U1.2, U1.3, U1.4, U1.5, U1.6, U1.7, U1.8",8,,PS2911-1-F3-AX,Renesas,Critical
+22,TCA9555PWR,"I/O Expander, 16 bit, I2C, SMBus, 2.3-5.5 Vin, TSSOP-24",U2,1,,TCA9555PWR,Texas Instruments,Critical
