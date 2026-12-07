@@ -2,10 +2,11 @@ Category,Manufacturer,Manufacturer Part Number,Quantity Required,Total Stock,Sho
 Connector,Molex,43650-0317,1100,908,192
 Critical,Diodes,AL5809-20P1-7,75,0,75
 Critical,IXYS,CPC1916Y,400,0,400
+Critical,Microchip,MIC2005A-1YM5-TR,500,104,396
 Critical,Molex,430450220,1600,469,1131
 Critical,Nexperia,"74LVC1G14GV,125",200,0,200
 Critical,Recom Power,R-7312P,25,0,25
-Critical,Renesas,PS2911-1-F3-AX,2000,228,1772
+Critical,Renesas,PS2911-1-F3-AX,2000,0,2000
 Critical,Texas Instruments,HDC3022DEJR,175,0,175
 Critical,TI,THVD1406DR,25,0,25
-Critical,Vishay,CRCW06034K70FKEDHP,3200,2177,1023
+Critical,Vishay,CRCW06034K70FKEDHP,3200,1997,1203
