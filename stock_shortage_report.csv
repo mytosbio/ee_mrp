@@ -1,11 +1,10 @@
 Category,Manufacturer,Manufacturer Part Number,Quantity Required,Total Stock,Shortfall
-Connector,Molex,43650-0317,1100,867,233
-Critical,Diodes,AL5809-20P1-7,75,0,75
+Connector,Molex,43650-0317,1100,576,524
 Critical,IXYS,CPC1916Y,400,0,400
 Critical,Molex,430450220,1600,424,1176
-Critical,Molex,430450620,400,386,14
+Critical,Molex,430450620,400,273,127
 Critical,Nexperia,"74LVC1G14GV,125",200,0,200
 Critical,Recom Power,R-7312P,25,0,25
 Critical,Texas Instruments,HDC3022DEJR,175,0,175
 Critical,TI,THVD1406DR,25,0,25
-Critical,Vishay,CRCW06034K70FKEDHP,3200,1997,1203
+Critical,Vishay,CRCW06034K70FKEDHP,3200,1887,1313
